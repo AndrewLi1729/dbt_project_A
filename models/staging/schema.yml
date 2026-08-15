@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "This is the staging model for customers."
+    columns:
+      - name: customer_id
+        description: "The unique identifier for each customer."
+        tests:
+            - not_null
+            - unique
+      - name: first_name
+        description: "The first name of the customer."
+      - name: last_name
+        description: "The last name of the customer."
+      - name: email
+        description: "The email address of the customer."
+      - name: created_at
+        description: "The timestamp when the customer was created."
+
+  - name: stg_orders
+    description: "This is the staging model for orders."
+    columns:
+      - name: order_id
+        description: "The unique identifier for each order."
+        tests:
+            - not_null
+            - unique
+      - name: customer_id
+        description: "The unique identifier for the customer who placed the order."
+        tests:
+            - not_null
+      - name: amount
+        description: "The total amount of the order."
+      - name: is_completed
+        description: "A flag indicating whether the order is completed (1) or not (0)."
+      - name: order_date
+        description: "The date when the order was placed."

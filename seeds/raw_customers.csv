@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,signup_date,country
+1,Andrew,Li,2024-01-15,UK
+2,Maria,Garcia,2024-01-22,ES
+3,James,Smith,2024-02-03,UK
+4,Li,Wei,2024-02-14,CN
+5,Sofia,Rossi,2024-03-01,IT
+6,John,Brown,2024-03-12,US
+7,Emma,Wilson,2024-03-28,UK
+8,Lucas,Martin,2024-04-05,FR
+9,Olivia,Jones,2024-04-19,US
+10,Noah,Miller,2024-05-02,UK
+11,Ava,Davis,2024-05-16,US
+12,Liam,Taylor,2024-06-01,UK
+13,Mia,Anderson,2024-06-14,IE
+14,Ethan,Thomas,2024-07-03,UK
+15,Isabella,Moore,2024-07-21,ES
